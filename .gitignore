@@ -1,0 +1,39 @@
+# Environment variables and secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Dependencies and build output
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+# Local databases and backups
+backend/data/
+*.db
+*.db-shm
+*.db-wal
+
+# Logs
+*.log
+
+# Local editor files
+.vscode/
+.idea/
+.DS_Store
+
+# Backend test and generated files
+backend/*.pdf
+backend/*-response.json
+backend/generated-*.json
+backend/eng.traineddata
+
+# Frontend temporary files
+frontend/tsc
+frontend/frontend@0.0.0
+frontend/src/app.css.backup
+frontend/pond-ai-test@1.0.0
